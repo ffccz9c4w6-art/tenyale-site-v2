@@ -1,0 +1,28 @@
+[
+ {
+  "model": "GW-1",
+  "slug": "gw-1",
+  "category": "New Arrival",
+  "type": "Mobile Stage TV Cart",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 630x450mm",
+   "Profile 36-325mm",
+   "Screen Size 32\"-75\""
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "3270",
+  "slug": "3270",
+  "category": "New Arrival",
+  "type": "Mobile Stage TV Cart",
+  "image": null,
+  "spec_lines": [
+   "Height Range 550-745mm",
+   "Max. VESA 600x400mm",
+   "Screen Size 32\"-75\""
+  ],
+  "image_status": "pending"
+ }
+]

@@ -1,0 +1,392 @@
+[
+ {
+  "model": "GH-40",
+  "slug": "gh-40",
+  "category": "New Arrival",
+  "type": "Split Wall Panel TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 26-375mm",
+   "Max. VESA 100x100-400x400mm",
+   "Screen Size 32\"-75\"",
+   "Weight Capacity 60kg"
+  ],
+  "image_status": "none"
+ },
+ {
+  "model": "GH-80",
+  "slug": "gh-80",
+  "category": "New Arrival",
+  "type": "Split Wall Panel TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 25-400mm",
+   "Max. VESA 400x100-600x400mm",
+   "Screen Size 45\"-80\"",
+   "Weight Capacity 80kg"
+  ],
+  "image_status": "none"
+ },
+ {
+  "model": "GT166",
+  "slug": "gt166",
+  "category": "New Arrival",
+  "type": "Solid Wood Stylish TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 600x600mm",
+   "Screen Size 75\"-100\"",
+   "Stretch 40-570mm",
+   "Weight Capacity 180kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "GT186",
+  "slug": "gt186",
+  "category": "New Arrival",
+  "type": "Solid Wood Stylish TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 800x600mm",
+   "Screen Size 75\"-130\"",
+   "Stretch 40-570mm",
+   "Weight Capacity 200kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "GT196",
+  "slug": "gt196",
+  "category": "New Arrival",
+  "type": "Solid Wood Stylish TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 900x600mm",
+   "Screen Size 75\"-140\"",
+   "Stretch 40-570mm",
+   "Weight Capacity 205kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "GL-65",
+  "slug": "gl-65",
+  "category": "New Arrival",
+  "type": "Aluminum Stylish TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 400x400mm",
+   "Profile 50-500mm",
+   "Screen Size 40\"-65\""
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "GL-75",
+  "slug": "gl-75",
+  "category": "New Arrival",
+  "type": "Aluminum Stylish TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 600x400mm",
+   "Profile 50-500mm",
+   "Screen Size 32\"-80\""
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "A2",
+  "slug": "a2",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 600x400mm",
+   "Screen Size 40\"-75\"",
+   "Stretch Distance 75-860mm",
+   "Weight Capacity 75kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "A6",
+  "slug": "a6",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 800x600mm",
+   "Screen Size 55\"-120\"",
+   "Stretch Distance 85-785mm",
+   "Weight Capacity 100kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "SP2",
+  "slug": "sp2",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 300x200-600x400mm",
+   "Screen Size 40\"-70\"",
+   "Stretch Distance 110-712mm",
+   "Weight Capacity 68.2kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "D60",
+  "slug": "d60",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 54-442mm",
+   "Max. VESA 200x200-400x400mm",
+   "Screen Size 32\"-60\"",
+   "Weight Capacity 80kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "D70",
+  "slug": "d70",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 54-442mm",
+   "Max. VESA 200x200-600x400mm",
+   "Screen Size 40\"-70\"",
+   "Weight Capacity 90kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "D80",
+  "slug": "d80",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 54-442mm",
+   "Max. VESA 200x200-600x400mm",
+   "Screen Size 40\"-80\"",
+   "Weight Capacity 100kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "D85",
+  "slug": "d85",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 35-435mm",
+   "Max. VESA 200x100-600x500mm",
+   "Screen Size 50\"-80\"",
+   "Weight Capacity 100kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "A7",
+  "slug": "a7",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 50-490mm",
+   "Max. VESA 400x400mm",
+   "Screen Size 40\"-70\"",
+   "Weight Capacity 45.5kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "A8",
+  "slug": "a8",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 55-500mm",
+   "Max. VESA 600x400mm",
+   "Screen Size 40\"-75\"",
+   "Weight Capacity 45.5kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "A9",
+  "slug": "a9",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 70-470mm",
+   "Max. VESA 200x200-600x500mm",
+   "Screen Size 40\"-86\"",
+   "Weight Capacity 80kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "A10",
+  "slug": "a10",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 50-648mm",
+   "Max. VESA 200x200-900x600mm",
+   "Screen Size 75\"-120\"",
+   "Weight Capacity 100kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "E8",
+  "slug": "e8",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 48-493mm",
+   "Max. VESA 600x400mm",
+   "Screen Size 40\"-75\"",
+   "Weight Capacity 50kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "845",
+  "slug": "845",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 400x400mm",
+   "Profile 20-220mm",
+   "Screen Size 32\"-65\"",
+   "Weight Capacity 45kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "GT-8",
+  "slug": "gt-8",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 600x400mm",
+   "Profile 33-430mm",
+   "Screen Size 32\"-80\"",
+   "Weight Capacity 55kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "GT-764",
+  "slug": "gt-764",
+  "category": "Heavy-Duty",
+  "type": "Heavy-Duty Full-Motion TV Wall Mount",
+  "image": null,
+  "spec_lines": [
+   "Max. VESA 600x400mm",
+   "Profile 40-460mm",
+   "Screen Size 40\"-90\"",
+   "Weight Capacity 75kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "CB01",
+  "slug": "cb01",
+  "category": "Ultra-Slim",
+  "type": "Ultra-Slim Full-Motion TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 23-323mm",
+   "Max. VESA 100x100-600x400mm",
+   "Screen Size 40\"-85\"",
+   "Weight Capacity 90kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "CB02",
+  "slug": "cb02",
+  "category": "Ultra-Slim",
+  "type": "Ultra-Slim Full-Motion TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 36-325mm",
+   "Max. VESA 200x200-650x500mm",
+   "Screen Size 50\"-100\"",
+   "Weight Capacity 100kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "CB03",
+  "slug": "cb03",
+  "category": "Ultra-Slim",
+  "type": "Ultra-Slim Full-Motion TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 28-220mm",
+   "Max. VESA 200x200-400x400mm",
+   "Screen Size 32\"-75\"",
+   "Weight Capacity 50kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "S40",
+  "slug": "s40",
+  "category": "Ultra-Slim",
+  "type": "Ultra-Slim Magnetic TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 8mm",
+   "Max. VESA 100x100-400x400mm",
+   "Screen Size 26\"-65\"",
+   "Weight Capacity 40kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "S60",
+  "slug": "s60",
+  "category": "Ultra-Slim",
+  "type": "Ultra-Slim Magnetic TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 8mm",
+   "Max. VESA 100x100-600x400mm",
+   "Screen Size 40\"-75\"",
+   "Weight Capacity 55kg"
+  ],
+  "image_status": "pending"
+ },
+ {
+  "model": "S80",
+  "slug": "s80",
+  "category": "Ultra-Slim",
+  "type": "Ultra-Slim Magnetic TV Mount",
+  "image": null,
+  "spec_lines": [
+   "Distance to Wall 8mm",
+   "Max. VESA 100x100-800x400mm",
+   "Screen Size 50\"-90\"",
+   "Weight Capacity 75kg"
+  ],
+  "image_status": "pending"
+ }
+]
