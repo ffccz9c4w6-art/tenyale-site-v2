@@ -106,6 +106,79 @@ footer.site li{list-style:none;margin:5px 0;font-size:14.5px}
 .line-hero .imgbox{border:1px solid var(--line);border-radius:var(--radius);background:#fff;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .line-hero .imgbox img{width:100%;height:100%;object-fit:contain;padding:14px}
 @media(max-width:760px){.hero h1{font-size:27px}.trustbar{grid-template-columns:repeat(2,1fr)}.detail{grid-template-columns:1fr}.line-hero{grid-template-columns:1fr}nav.main{display:none}}
+
+/* --- Order 036: three line themes (A dark industrial / B bright editorial / C blue blocks) --- */
+body.theme-a{--ink:#f3f4f6;--muted:#9ca3af;--blue:#f97316;--blue-d:#fdba74;--amber:#f59e0b;--bg:#0c0d10;--bg2:#14161b;--line:#262a33;background:#0c0d10}
+body.theme-a header.site{background:#0c0d10}
+body.theme-a .logo{color:#fff}
+body.theme-a nav.main a{color:#e5e7eb}
+body.theme-a .hero{background:linear-gradient(160deg,#17130e,#0c0d10 60%)}
+body.theme-a .hero h1{color:#fff;text-transform:uppercase;letter-spacing:.5px;font-size:40px}
+body.theme-a h2.sec{color:#fff;text-transform:uppercase;letter-spacing:.5px}
+body.theme-a .card{background:#15171c}
+body.theme-a .card .ph{background:#1d2027}
+body.theme-a .trustbar .t{background:#15171c}
+body.theme-a .trustbar .v{color:#fb923c}
+body.theme-a .gallery .main{background:#15171c}
+body.theme-a .btn.ghost{background:transparent;color:#fb923c}
+body.theme-a .btn.primary{color:#fff}
+body.theme-a .filters button{background:#15171c;color:#e5e7eb}
+body.theme-a table.spec-table th{background:#1a1d24}
+body.theme-a footer.site{background:#08090b}
+body.theme-a form.quote input,body.theme-a form.quote textarea,body.theme-a form.quote select{background:#15171c;color:#f3f4f6}
+body.theme-b{--ink:#111827;--muted:#6b7280;--blue:#1d4ed8;--blue-d:#111827;--bg:#ffffff;--bg2:#fafafa;--line:#e5e7eb}
+body.theme-b .hero{background:#fff;padding:72px 0 56px}
+body.theme-b .hero h1{font-size:46px;letter-spacing:-1px;color:#111827}
+body.theme-b section.block{padding:56px 0}
+body.theme-b h2.sec{font-size:30px;letter-spacing:-.5px;counter-increment:sec}
+body.theme-b h2.sec::before{content:counter(sec,decimal-leading-zero) "  ";color:var(--amber);font-size:20px;vertical-align:6px}
+body.theme-b{counter-reset:sec}
+body.theme-b .card{border-radius:4px}
+body.theme-b .cat-no{color:var(--blue)}
+body.theme-c{--ink:#16233f;--muted:#5b6b8c;--blue:#0b2a6b;--blue-d:#081f4f;--amber:#f59e0b;--bg:#ffffff;--bg2:#eef2fb;--line:#d7e0f2}
+body.theme-c .hero{background:linear-gradient(115deg,#081f4f 55%,#0b2a6b 55.2%,#123a8a);color:#fff}
+body.theme-c .hero h1{color:#fff;font-size:42px;text-transform:uppercase}
+body.theme-c .hero p.sub{color:#c7d5f5}
+body.theme-c .btn.primary{background:var(--amber);border-color:var(--amber);color:#16233f}
+body.theme-c .trustbar .v{font-size:42px;color:#0b2a6b}
+body.theme-c h2.sec{color:#0b2a6b;text-transform:uppercase}
+body.theme-c .card{border-radius:4px;border-top:4px solid var(--amber)}
+/* homepage tri-split entrance */
+.tri{position:relative;height:100vh;min-height:560px;overflow:hidden;background:#0c0d10}
+.tri .panel{position:absolute;inset:0;display:block;color:#fff;transition:filter .25s}
+.tri .panel:hover{filter:brightness(1.12)}
+.tri .p-locks{background:linear-gradient(150deg,#123a8a,#081f4f 70%);clip-path:polygon(0 0,42% 0,30% 100%,0 100%)}
+.tri .p-mounts{background:linear-gradient(160deg,#ffffff,#dbe7f7);clip-path:polygon(42% 0,72% 0,60% 100%,30% 100%);color:#16233f}
+.tri .p-smoker{background:linear-gradient(160deg,#1a120b,#0c0d10 65%);clip-path:polygon(72% 0,100% 0,100% 100%,60% 100%)}
+.tri .inner{position:absolute;top:26%}
+.tri .p-locks .inner{left:4%;max-width:26%}
+.tri .p-mounts .inner{left:38%;max-width:24%}
+.tri .p-smoker .inner{left:72%;max-width:24%}
+.tri h2{font-size:clamp(26px,3.6vw,52px);line-height:1.05;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+.tri .p-smoker h2 .accent{color:#f97316}
+.tri .rule{width:44px;height:3px;background:var(--amber);margin:16px 0}
+.tri .subs{font-size:13px;letter-spacing:2px;text-transform:uppercase;opacity:.85;line-height:1.9}
+.tri .enter{position:absolute;bottom:6%;font-size:14px;letter-spacing:3px;text-transform:uppercase}
+.tri .p-locks .enter{left:4%}
+.tri .p-mounts .enter{left:36%}
+.tri .p-smoker .enter{left:70%;color:#f59e0b}
+.tri .brand{position:absolute;top:26px;left:50%;transform:translateX(-50%);text-align:center;z-index:5;color:#16233f}
+.tri .brand .logo{font-size:30px;letter-spacing:8px}
+.tri .brand .tag{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#5b6b8c;margin-top:4px}
+@media(max-width:760px){
+.tri{height:100svh;min-height:520px}
+.tri .p-locks{clip-path:polygon(0 0,100% 0,100% 30%,0 38%)}
+.tri .p-mounts{clip-path:polygon(0 38%,100% 30%,100% 64%,0 72%)}
+.tri .p-smoker{clip-path:polygon(0 72%,100% 64%,100% 100%,0 100%)}
+.tri .inner{top:auto;max-width:80%!important}
+.tri .p-locks .inner{left:6%;top:9%}
+.tri .p-mounts .inner{left:6%;top:42%}
+.tri .p-smoker .inner{left:6%;top:76%}
+.tri .enter{display:none}
+.tri .brand{top:12px}
+.tri .brand .logo{font-size:22px;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.tri .brand .tag{color:#dbeafe}
+}
 """
 
 JS = """
@@ -127,7 +200,7 @@ document.addEventListener('DOMContentLoaded',function(){
 });
 """
 
-def shell(depth, title, body, wa_prefill):
+def shell(depth, title, body, wa_prefill, theme="b"):
     p = prefix(depth)
     nav = "".join(
         f'<a href="{p}{l["path"]}/index.html">{esc(l["name"])}</a>' for l in LINES)
@@ -139,7 +212,7 @@ def shell(depth, title, body, wa_prefill):
 <title>{esc(title)} | {esc(SITE['brand'])}</title>
 <link rel="stylesheet" href="{p}assets/css/style.css" />
 </head>
-<body>
+<body class="theme-{theme}">
 <header class="site"><div class="bar">
 <a class="logo" href="{p}index.html">{esc(SITE['brand'])}<span>.</span></a>
 <nav class="main">
@@ -244,39 +317,38 @@ def inquiry_band(depth, wa_prefill):
 </div></section>"""
 
 def build_home(stats):
-    line_cards = ""
-    for line in LINES:
-        count = stats[line["id"]]
-        sub = f"{count} models" if count else "Catalogue in preparation"
-        if line.get("hero_image"):
-            img = f'<img src="assets/img/{line["id"]}/hero.webp" alt="{esc(line["name"])}" loading="lazy" />'
-        else:
-            img = placeholder(line["name"], sub)
-        line_cards += f"""<article class="card"><div class="ph">{img}</div>
-<div class="body"><span class="cat-no">Product Line</span><h3>{esc(line['name'])}</h3>
-<p class="spec">{esc(line['tagline'])}</p>
-<div class="foot"><a class="btn primary small" href="{line['path']}/index.html">View Products</a></div>
-</div></article>"""
-    body = f"""<section class="hero"><div class="wrap">
-<h1>Manufacturing partner for BBQ &amp; outdoor, TV mounts, ergonomic products and locks.</h1>
-<p class="sub">Factory-direct supply for importers, distributors and private-label programs. Send us a model and quantity to get pricing, MOQ and lead time.</p>
-<div class="cta-row"><a class="btn primary" href="quote/index.html">Get a Quote</a>
-<a class="btn ghost" href="#lines">View Products</a></div>
-</div></section>
-{trust_bar()}
-<section class="block" id="lines"><div class="wrap">
-<h2 class="sec">Product Lines</h2>
-<p class="note">Four product lines, one factory partner. Each line has its own catalogue, specifications and inquiry channel.</p>
-<div class="grid">{line_cards}</div>
-</div></section>
-<section class="block alt"><div class="wrap">
-<h2 class="sec">Factory &amp; OEM/ODM</h2>
-<p class="note">Production, quality control and certification information is collected on our factory page. OEM and private-label programs are welcome across all product lines.</p>
-<div class="cta-row"><a class="btn primary" href="oem-factory/index.html">OEM/ODM &amp; Factory</a>
-<a class="btn ghost" href="resources/index.html">Download Catalogues</a></div>
-</div></section>
-{inquiry_band(0, 'Hello, I would like a quotation.')}"""
-    return write_page("index.html", shell(0, "Home", body, "Hello, I would like a quotation."))
+    body = f"""<div class="tri">
+<a class="panel p-locks" href="locks/index.html"><span class="inner">
+<h2>Locks &amp;<br />Hardware</h2><div class="rule"></div>
+<p class="subs">Door Handles<br />Mortise Locks<br />Security</p></span>
+<span class="enter">Enter &#8594;</span></a>
+<a class="panel p-mounts" href="tv-mounts/index.html"><span class="inner">
+<h2>Mounts<br />&amp; Arms</h2><div class="rule"></div>
+<p class="subs">Monitor Arms<br />Wall Mounts<br />Ergonomics</p></span>
+<span class="enter">Enter &#8594;</span></a>
+<a class="panel p-smoker" href="bbq/index.html"><span class="inner">
+<h2>Smoker<br /><span class="accent">Grills</span></h2><div class="rule"></div>
+<p class="subs">Offset Smokers<br />Pellet Grills<br />Outdoor Cooking</p></span>
+<span class="enter">Enter &#8594;</span></a>
+<div class="brand"><div class="logo">{esc(SITE['brand'])}</div>
+<div class="tag">One Entrance, Three Worlds</div></div>
+</div>
+<a class="wa-float" href="{esc(wa_link('Hello, I would like a quotation.'))}" target="_blank" rel="noopener">WhatsApp</a>"""
+    page = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{esc(SITE['brand'])} — Locks &amp; Hardware / Mounts &amp; Arms / Smoker Grills</title>
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+{body}
+<script src="assets/js/site.js"></script>
+</body>
+</html>
+"""
+    return write_page("index.html", page)
 
 def build_line(line, items, stats):
     depth = 1
@@ -321,7 +393,7 @@ def build_line(line, items, stats):
 {pending_html}
 {inquiry_band(depth, line['whatsapp_prefill'])}"""
     return write_page(f"{line['path']}/index.html",
-                      shell(depth, line["name"], body, line["whatsapp_prefill"]))
+                      shell(depth, line["name"], body, line["whatsapp_prefill"], line.get("theme","b")))
 
 def build_list(line, items):
     depth = 2
@@ -347,7 +419,7 @@ def build_list(line, items):
 </div></section>
 {inquiry_band(depth, line['whatsapp_prefill'])}"""
     return write_page(f"{line['path']}/{line['list_path']}/index.html",
-                      shell(depth, f"{line['name']} {line['list_name']}", body, line["whatsapp_prefill"]))
+                      shell(depth, f"{line['name']} {line['list_name']}", body, line["whatsapp_prefill"], line.get("theme","b")))
 
 def build_detail(line, item, items):
     depth = 2
@@ -394,7 +466,7 @@ def build_detail(line, item, items):
 </div></section>
 {inquiry_band(depth, line['whatsapp_prefill'])}"""
     return write_page(f"{line['path']}/{item['slug']}/index.html",
-                      shell(depth, item["model"], body, line["whatsapp_prefill"]))
+                      shell(depth, item["model"], body, line["whatsapp_prefill"], line.get("theme","b")))
 
 def cert_table():
     rows = "".join(

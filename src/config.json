@@ -1,1 +1,139 @@
-{"lines":[{"card_specs":["Product size","Cooking height","Cooking grid"],"catalogue":"","categories":["Smoker Grill"],"data":"bbq.json","hero_image":"rep-charcoal-grill.jpg","id":"bbq","list_name":"Smoker Grill","list_path":"smoker-grill","name":"BBQ & Outdoor","path":"bbq","spec_fields":["Product size","Cooking height","Cooking grid","Carton size","1*40HQ"],"subcategories_pending":["Portable Grill","Gas Grill","Kettle Grill","Charcoal Grill","Fire Pit","Grill Cart","Pizza Oven","Roaster Grill","Firewood Rack","Gas & Charcoal Grill"],"tagline":"Smoker grills and outdoor cooking products for wholesale and OEM programs.","whatsapp_prefill":"Hello, I am interested in your BBQ & Outdoor products."},{"card_specs":[],"catalogue":"","categories":["New Arrival","Heavy-Duty","Ultra-Slim"],"data":"tv.json","hero_image":"","id":"tv","list_name":"All Models","list_path":"models","name":"TV Mounts & Stands","path":"tv-mounts","spec_fields":[],"tagline":"TV wall mounts for retail, distribution and OEM programs.","whatsapp_prefill":"Hello, I am interested in your TV mounts."},{"card_specs":[],"catalogue":"","categories":["TV Carts & Stands"],"data":"ergo.json","hero_image":"","id":"ergo","list_name":"All Models","list_path":"models","name":"Ergo & TV Carts","path":"ergo","spec_fields":[],"subcategories_pending":["Monitor Arms","Monitor Stand Risers","Standing Desk Converters","Gas Spring Monitor Arms","Cantilever Wall Mounts","Cable Management"],"tagline":"TV carts, monitor arms and ergonomic mounting products.","whatsapp_prefill":"Hello, I am interested in your ergo and TV cart products."},{"card_specs":[],"catalogue":"","categories":[],"data":"","hero_image":"","id":"locks","list_name":"All Models","list_path":"models","name":"Locks & Hardware","path":"locks","spec_fields":["Lock body","Door thickness","IP rating"],"structure_only":true,"tagline":"Smart locks and door hardware. Catalogue in preparation.","whatsapp_prefill":"Hello, I am interested in your locks and hardware products."}],"site":{"brand":"TENYALE","form_endpoint":"","form_note":"PLACEHOLDER: set form endpoint / inbox email when Boss confirms","response_promise":"","response_promise_note":"Pending Boss confirmation of inquiry handler (scheme V1 open item 2)","trust_numbers":[{"label":"Years of manufacturing","value":"—"},{"label":"Factory area (m²)","value":"—"},{"label":"Monthly capacity","value":"—"},{"label":"Certifications","value":"—"}],"trust_numbers_note":"PLACEHOLDER values: fill with verified figures only","whatsapp_note":"PLACEHOLDER: replace with Boss-confirmed WhatsApp number","whatsapp_number":"0000000000"}}
+{
+ "lines": [
+  {
+   "card_specs": [
+    "Product size",
+    "Cooking height",
+    "Cooking grid"
+   ],
+   "catalogue": "",
+   "categories": [
+    "Smoker Grill"
+   ],
+   "data": "bbq.json",
+   "hero_image": "rep-charcoal-grill.jpg",
+   "id": "bbq",
+   "list_name": "Smoker Grill",
+   "list_path": "smoker-grill",
+   "name": "BBQ & Outdoor",
+   "path": "bbq",
+   "spec_fields": [
+    "Product size",
+    "Cooking height",
+    "Cooking grid",
+    "Carton size",
+    "1*40HQ"
+   ],
+   "subcategories_pending": [
+    "Portable Grill",
+    "Gas Grill",
+    "Kettle Grill",
+    "Charcoal Grill",
+    "Fire Pit",
+    "Grill Cart",
+    "Pizza Oven",
+    "Roaster Grill",
+    "Firewood Rack",
+    "Gas & Charcoal Grill"
+   ],
+   "tagline": "Smoker grills and outdoor cooking products for wholesale and OEM programs.",
+   "whatsapp_prefill": "Hello, I am interested in your BBQ & Outdoor products.",
+   "theme": "a"
+  },
+  {
+   "card_specs": [],
+   "catalogue": "",
+   "categories": [
+    "New Arrival",
+    "Heavy-Duty",
+    "Ultra-Slim"
+   ],
+   "data": "tv.json",
+   "hero_image": "",
+   "id": "tv",
+   "list_name": "All Models",
+   "list_path": "models",
+   "name": "TV Mounts & Stands",
+   "path": "tv-mounts",
+   "spec_fields": [],
+   "tagline": "TV wall mounts for retail, distribution and OEM programs.",
+   "whatsapp_prefill": "Hello, I am interested in your TV mounts.",
+   "theme": "b"
+  },
+  {
+   "card_specs": [],
+   "catalogue": "",
+   "categories": [
+    "TV Carts & Stands"
+   ],
+   "data": "ergo.json",
+   "hero_image": "",
+   "id": "ergo",
+   "list_name": "All Models",
+   "list_path": "models",
+   "name": "Ergo & TV Carts",
+   "path": "ergo",
+   "spec_fields": [],
+   "subcategories_pending": [
+    "Monitor Arms",
+    "Monitor Stand Risers",
+    "Standing Desk Converters",
+    "Gas Spring Monitor Arms",
+    "Cantilever Wall Mounts",
+    "Cable Management"
+   ],
+   "tagline": "TV carts, monitor arms and ergonomic mounting products.",
+   "whatsapp_prefill": "Hello, I am interested in your ergo and TV cart products.",
+   "theme": "b"
+  },
+  {
+   "card_specs": [],
+   "catalogue": "",
+   "categories": [],
+   "data": "",
+   "hero_image": "",
+   "id": "locks",
+   "list_name": "All Models",
+   "list_path": "models",
+   "name": "Locks & Hardware",
+   "path": "locks",
+   "spec_fields": [
+    "Lock body",
+    "Door thickness",
+    "IP rating"
+   ],
+   "structure_only": true,
+   "tagline": "Smart locks and door hardware. Catalogue in preparation.",
+   "whatsapp_prefill": "Hello, I am interested in your locks and hardware products.",
+   "theme": "c"
+  }
+ ],
+ "site": {
+  "brand": "TENYALE",
+  "form_endpoint": "",
+  "form_note": "PLACEHOLDER: set form endpoint / inbox email when Boss confirms",
+  "response_promise": "",
+  "response_promise_note": "Pending Boss confirmation of inquiry handler (scheme V1 open item 2)",
+  "trust_numbers": [
+   {
+    "label": "Years of manufacturing",
+    "value": "—"
+   },
+   {
+    "label": "Factory area (m²)",
+    "value": "—"
+   },
+   {
+    "label": "Monthly capacity",
+    "value": "—"
+   },
+   {
+    "label": "Certifications",
+    "value": "—"
+   }
+  ],
+  "trust_numbers_note": "PLACEHOLDER values: fill with verified figures only",
+  "whatsapp_note": "PLACEHOLDER: replace with Boss-confirmed WhatsApp number",
+  "whatsapp_number": "0000000000"
+ }
+}
