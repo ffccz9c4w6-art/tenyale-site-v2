@@ -7,40 +7,34 @@
 <link rel="stylesheet" href="assets/css/style.css" />
 <style>
   html,body{margin:0;padding:0;height:100%;background:#0b1220;overflow:hidden}
-  .gate{position:fixed;inset:0;display:flex}
-  .gate a.panel{position:relative;flex:1 1 0;display:block;text-decoration:none;overflow:hidden;
-    margin-left:-4.5vw;transition:filter .35s ease}
-  .gate a.panel:first-child{margin-left:0}
-  .gate a.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;
-    transform:scale(1.02);transition:transform .6s ease}
-  .gate a.panel:hover img{transform:scale(1.09)}
-  .gate a.panel:hover{filter:brightness(1.07);z-index:3}
-  .gate .p-locks{clip-path:polygon(0 0,100% 0,calc(100% - 4.5vw) 100%,0 100%);z-index:1}
-  .gate .p-mounts{clip-path:polygon(4.5vw 0,100% 0,calc(100% - 4.5vw) 100%,0 100%);z-index:2}
-  .gate .p-bbq{clip-path:polygon(4.5vw 0,100% 0,100% 100%,0 100%);z-index:1}
-  .gate .brand{position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:10;text-align:center;
-    background:rgba(8,12,22,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);
-    border-radius:999px;padding:8px 26px 9px;pointer-events:none}
-  .gate .brand .logo{color:#fff;font:700 22px/1.1 Arial,Helvetica,sans-serif;letter-spacing:.35em;text-indent:.35em}
-  .gate .brand .tag{color:#f5b53f;font:600 10px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.3em;text-indent:.3em;margin-top:3px}
+  .gatefull{position:fixed;inset:0}
+  .gatefull img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+  .gatefull a.zone{position:absolute;top:0;bottom:0;display:block;transition:background .3s ease}
+  .gatefull a.zone:hover{background:rgba(255,255,255,.08)}
+  .gatefull .z-locks{left:0;width:40%;clip-path:polygon(0 0,100% 0,72% 100%,0 100%)}
+  .gatefull .z-mounts{left:29%;width:42%;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%)}
+  .gatefull .z-bbq{right:0;width:44%;clip-path:polygon(26% 0,100% 0,100% 100%,0 100%)}
+  .gate-stack{display:none}
   @media (max-width:760px){
-    .gate{flex-direction:column}
-    .gate a.panel{margin-left:0;margin-top:-6vh}
-    .gate a.panel:first-child{margin-top:0}
-    .gate .p-locks{clip-path:polygon(0 0,100% 0,100% calc(100% - 6vh),0 100%)}
-    .gate .p-mounts{clip-path:polygon(0 6vh,100% 0,100% calc(100% - 6vh),0 100%)}
-    .gate .p-bbq{clip-path:polygon(0 6vh,100% 0,100% 100%,0 100%)}
-    .gate .brand{top:8px;padding:6px 18px 7px}
-    .gate .brand .logo{font-size:17px}
+    html,body{overflow:auto}
+    .gatefull{display:none}
+    .gate-stack{display:block}
+    .gate-stack a{display:block;line-height:0}
+    .gate-stack img{width:100%;height:auto;display:block}
   }
 </style>
 </head>
 <body>
-<div class="gate">
-<a class="panel p-locks" href="locks/index.html"><img src="assets/img/gate-locks.webp" alt="Locks &amp; Hardware" /></a>
-<a class="panel p-mounts" href="tv-mounts/index.html"><img src="assets/img/gate-mounts.webp" alt="Mounts &amp; Arms" /></a>
-<a class="panel p-bbq" href="bbq/index.html"><img src="assets/img/gate-bbq.webp" alt="Smoker Grills" /></a>
-<div class="brand"><div class="logo">TENYALE</div><div class="tag">ONE ENTRANCE, THREE WORLDS</div></div>
+<div class="gatefull">
+<img class="bg" src="assets/img/gateway-full.webp" alt="TENYALE — One Entrance, Three Worlds" />
+<a class="zone z-locks" href="locks/index.html" aria-label="Locks &amp; Hardware"></a>
+<a class="zone z-mounts" href="tv-mounts/index.html" aria-label="Mounts &amp; Arms"></a>
+<a class="zone z-bbq" href="bbq/index.html" aria-label="Smoker Grills"></a>
+</div>
+<div class="gate-stack">
+<a href="locks/index.html"><img src="assets/img/poster-locks.webp" alt="Locks &amp; Hardware" /></a>
+<a href="tv-mounts/index.html"><img src="assets/img/poster-mounts.webp" alt="Mounts &amp; Arms" /></a>
+<a href="bbq/index.html"><img src="assets/img/poster-bbq.webp" alt="Smoker Grills" /></a>
 </div>
 <a class="wa-float" href="https://wa.me/0000000000?text=Hello%2C%20I%20would%20like%20a%20quotation." target="_blank" rel="noopener">WhatsApp</a>
 <script src="assets/js/site.js"></script>
