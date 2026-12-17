@@ -23,7 +23,7 @@
   .p-locks:hover .door-leaf{transform:rotateY(-72deg)}
   /* ---- mounts video ---- */
   .vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:78% 50%}
-  .p-mounts .vid{object-fit:cover;object-position:72% 32%}
+  .p-mounts .vid{object-fit:contain;object-position:center;width:94%;height:62%;left:3%;top:33%;inset:auto}
   /* ---- bbq video ---- */
   /* ---- text layer ---- */
   .txt{position:absolute;z-index:5;color:#fff;pointer-events:none}
@@ -32,7 +32,7 @@
   .txt .sub{margin-top:12px;font-size:clamp(8px,.8vw,12px);letter-spacing:.32em;line-height:1.9;color:#dbe4f5}
   .txt .enter{margin-top:16px;font-size:clamp(9px,.85vw,13px);letter-spacing:.3em;color:#fff}
   .t-locks{left:7%;top:34%}
-  .t-mounts{left:16%;top:15%;color:#16233c}
+  .t-mounts{left:24%;top:9%;color:#16233c}
   .t-mounts .sub{color:#41506b}
   .t-mounts .enter{color:#16233c}
   .t-bbq{right:6%;top:15%;text-align:left}
@@ -46,7 +46,6 @@
 </style>
 </head>
 <body>
-<div class="topbar"><div class="logo">TENYALE</div><div class="tag">ONE ENTRANCE, THREE WORLDS</div></div>
 <div class="stage">
   <a class="panel p-locks" href="#" onclick="return false">
     <div class="door-wrap">
@@ -56,7 +55,7 @@
     <div class="txt t-locks"><h2>Locks &amp;<br/>Hardware</h2><div class="sub">DOOR HANDLES ·<br/>MORTISE LOCKS ·<br/>SECURITY</div><div class="enter">ENTER →</div></div>
   </a>
   <a class="panel p-mounts" href="#" onclick="return false">
-    <video class="vid" id="vMon" muted loop playsinline preload="metadata" poster="assets/monitor-clean-poster.jpg" src="assets/monitor-clean.mp4"></video>
+    <video class="vid" id="vMon" muted loop playsinline preload="metadata" poster="assets/monitor-panel-poster.jpg" src="assets/monitor-panel.mp4"></video>
     <div class="txt t-mounts"><h2>Mounts<br/>&amp; Arms</h2><div class="sub">MONITOR ARMS ·<br/>WALL MOUNTS ·<br/>ERGONOMICS</div><div class="enter">ENTER →</div></div>
   </a>
   <a class="panel p-bbq" href="#" onclick="return false">
@@ -64,7 +63,6 @@
     <div class="txt t-bbq"><h2>Smoker<br/><span class="accent">Grills</span></h2><div class="sub">OFFSET SMOKERS ·<br/>PELLET GRILLS ·<br/>OUTDOOR COOKING</div><div class="enter">ENTER →</div></div>
   </a>
 </div>
-<div class="hint">鼠标悬停试：左门开 · 中显示器转头 · 右烤炉冒烟</div>
 <script>
   function hoverPlay(id){var v=document.getElementById(id);var p=v.closest('.panel');
     p.addEventListener('mouseenter',function(){v.play();});
