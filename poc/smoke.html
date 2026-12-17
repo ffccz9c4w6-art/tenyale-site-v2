@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>烤炉烟：视频版 vs 代码版</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0b0f1a;color:#fff;font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.bar{padding:16px 22px;display:flex;gap:18px;align-items:baseline;flex-wrap:wrap}
+.bar h1{font-size:19px;letter-spacing:.06em}
+.bar p{color:#9fb0cc;font-size:13px}
+.wrap{display:grid;grid-template-columns:1fr 1.55fr;gap:14px;padding:0 14px 14px}
+figure{position:relative;background:#000;overflow:hidden;border-radius:6px}
+figcaption{position:absolute;left:14px;bottom:12px;z-index:5;background:rgba(5,8,15,.72);padding:7px 12px;border-radius:4px;font-size:14px;letter-spacing:.08em}
+figcaption b{color:#ff8a00}
+.vidbox{aspect-ratio:9/16;max-height:calc(100vh - 110px);margin:0 auto}
+.vidbox video{width:100%;height:100%;object-fit:cover;display:block}
+.codebox{aspect-ratio:16/9;align-self:start}
+.codebox img{width:100%;height:100%;object-fit:cover;display:block}
+#smoke{position:absolute;inset:0;width:100%;height:100%}
+.note{padding:0 22px 18px;color:#9fb0cc;font-size:13px;line-height:1.7}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bar"><h1>烤炉冒烟 · 两版对比</h1><p>左：视频版（悬停播放）　右：代码粒子烟（自动循环 24 秒：起烟 → 稳定 → 渐弱 → 停；悬停烟量加大）</p></div>
+<div class="wrap">
+<figure class="vidbox"><figcaption><b>视频版</b> · 1.4 MB</figcaption>
+<video id="v" muted loop playsinline preload="metadata" poster="assets/smoker-still.webp" src="assets/smoker-smoke.mp4"></video></figure>
+<figure class="codebox" id="codeBox"><figcaption><b>代码版</b> · 静图 + 几 KB 代码</figcaption>
+<img id="bg" src="assets/bbq-punk.jpg" alt=""/><canvas id="smoke"></canvas></figure>
+</div>
+<p class="note">代码版底图就是你刚定的去火箱 punk 版原图，粒子烟从左烟囱口升起，接上图里本来那缕淡烟。看手感：烟的粗细、升速、节奏对不对味，不对我调参数，不用重新生成。</p>
+<script>
+var v=document.getElementById('v');
+v.parentElement.addEventListener('mouseenter',function(){v.play()});
+v.parentElement.addEventListener('mouseleave',function(){v.pause();v.currentTime=0});
+v.parentElement.addEventListener('click',function(){v.paused?v.play():v.pause()});
+(function(){
+var box=document.getElementById('codeBox'),img=document.getElementById('bg'),cv=document.getElementById('smoke'),ctx=cv.getContext('2d');
+var EMIT_X=0.632,EMIT_Y=0.228,MAX=120,RATE=14,CYCLE=24;
+var sprite=document.createElement('canvas');sprite.width=sprite.height=128;
+var g=sprite.getContext('2d'),gr=g.createRadialGradient(64,64,0,64,64,64);
+gr.addColorStop(0,'rgba(205,213,228,1)');gr.addColorStop(.3,'rgba(198,208,224,.55)');
+gr.addColorStop(.65,'rgba(190,202,220,.16)');gr.addColorStop(1,'rgba(186,198,218,0)');
+g.fillStyle=gr;g.fillRect(0,0,128,128);
+var W=0,H=0,dpr=1;
+function resize(){dpr=Math.min(devicePixelRatio||1,2);W=box.clientWidth;H=box.clientHeight;cv.width=W*dpr;cv.height=H*dpr;}
+addEventListener('resize',resize);resize();
+var rnd=function(a,b){return a+Math.random()*(b-a)};
+var smooth=function(t){return t*t*(3-2*t)};
+function envelope(t){if(t<6)return smooth(t/6);if(t<16)return 1;if(t<22)return 1-smooth((t-16)/6);return 0;}
+var parts=[],hoverT=1,hover=1,sim=10,acc=0,last=performance.now();
+box.addEventListener('pointerenter',function(){hoverT=1.6});
+box.addEventListener('pointerleave',function(){hoverT=1});
+function spawn(){if(parts.length>=MAX)return;
+parts.push({x:EMIT_X+rnd(-.0015,.0015),y:EMIT_Y,age:0,life:rnd(5,7.5),
+r0:rnd(.004,.006),r1:rnd(.034,.058),a:rnd(.24,.36),v0:rnd(.030,.040),vMin:rnd(.015,.021),
+drift:rnd(-.002,.002),phase:rnd(0,6.28),freq:rnd(.9,1.6)});}
+for(var k=0;k<80;k++){spawn();var q=parts[parts.length-1];if(q){q.age=rnd(0,q.life*.92);q.y=EMIT_Y-q.age*.028;q.x+=q.age*.006;}}
+function frame(now){var dt=Math.min((now-last)/1000,.05);last=now;sim+=dt;
+hover+=(hoverT-hover)*(1-Math.exp(-dt/.35));
+acc+=RATE*envelope(sim%CYCLE)*hover*dt;
+while(acc>=1){acc-=1;spawn();}
+ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);
+for(var i=parts.length-1;i>=0;i--){var p=parts[i];p.age+=dt;
+if(p.age>=p.life){parts.splice(i,1);continue;}
+var t=p.age/p.life;
+var vy=p.v0*Math.exp(-p.age*.6)+p.vMin;
+p.y-=vy*dt;
+p.x+=(.004+Math.max(0,EMIT_Y-p.y)*.02+p.drift)*dt;
+var wob=Math.sin(p.age*p.freq*2.2+p.phase)*(.0012+t*.007);
+var alpha=p.a*smooth(Math.min(1,t/.14))*Math.pow(1-t,1.6);
+if(alpha<.002)continue;
+var r=(p.r0+(p.r1-p.r0)*Math.pow(t,.85))*W;
+ctx.globalAlpha=alpha;
+ctx.drawImage(sprite,(p.x+wob)*W-r,p.y*H-r*H/W*1.78,r*2,r*2*H/W*1.78);}
+ctx.globalAlpha=1;requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+})();
+</script></body></html>
