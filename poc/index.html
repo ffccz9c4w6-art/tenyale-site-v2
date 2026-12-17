@@ -27,8 +27,11 @@ html,body{height:100%;background:#070d18;font-family:Arial,Helvetica,sans-serif;
 .txt .sub{margin-top:12px;font-size:clamp(8px,.8vw,12px);letter-spacing:.32em;line-height:1.9;color:#dbe4f5}
 .txt .enter{margin-top:16px;font-size:clamp(9px,.85vw,13px);letter-spacing:.3em}
 .t-locks{left:7%;top:34%}
-.t-mounts{left:29%;top:11%;color:#16233c}
+.t-mounts{left:29%;top:9%;color:#101f38}
+.t-mounts h2{font-size:clamp(28px,3.9vw,60px)}
+.t-mounts .rule{width:52px;height:5px;background:#ff8a00;margin-bottom:14px}
 .t-mounts .sub{color:#41506b}
+.t-mounts .enter{color:#ff8a00;font-weight:700}
 .t-bbq{right:6%;top:15%}
 @media (max-width:760px){html,body{overflow:auto}.stage{position:static;flex-direction:column}.panel{flex:none;height:62vh;clip-path:none;margin:0}.topbar{position:absolute}.scene{left:6%;width:88%;top:34%}.t-mounts{left:7%}}
 </style></head><body>
@@ -38,7 +41,7 @@ html,body{height:100%;background:#070d18;font-family:Arial,Helvetica,sans-serif;
 <div class="txt t-locks"><h2>Locks &amp;<br/>Hardware</h2><div class="sub">DOOR HANDLES ·<br/>MORTISE LOCKS ·<br/>SECURITY</div><div class="enter">ENTER →</div></div></a>
 <a class="panel p-mounts" href="#" onclick="return false">
 <div class="scene"><video id="vMon" muted loop playsinline preload="metadata" poster="assets/monitor-scene-poster.jpg" src="assets/monitor-scene.mp4"></video></div>
-<div class="txt t-mounts"><h2>Mounts<br/>&amp; Arms</h2><div class="sub">MONITOR ARMS · WALL MOUNTS · ERGONOMICS</div><div class="enter">ENTER →</div></div></a>
+<div class="txt t-mounts"><div class="rule"></div><h2>Mounts<br/>&amp; <span class="accent">Arms</span></h2><div class="sub">MONITOR ARMS ·<br/>WALL MOUNTS ·<br/>ERGONOMICS</div><div class="enter">ENTER →</div></div></a>
 <a class="panel p-bbq" href="#" onclick="return false">
 <video class="vid" id="vBbq" muted loop playsinline preload="metadata" poster="assets/smoker-still.webp" src="assets/smoker-smoke.mp4" style="object-position:50% 40%"></video>
 <div class="txt t-bbq"><h2>Smoker<br/><span class="accent">Grills</span></h2><div class="sub">OFFSET SMOKERS ·<br/>PELLET GRILLS ·<br/>OUTDOOR COOKING</div><div class="enter">ENTER →</div></div></a>
